@@ -1,0 +1,5 @@
+package com.example.LoanTransactionService.model;
+
+public class LoanTransaction {
+
+}
